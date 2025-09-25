@@ -26,3 +26,6 @@ FAQ Trabalhista → lista com respostas para as dúvidas mais comuns, sempre aco
 Simulador Básico (ex: cálculo de férias ou hora extra) → ferramenta prática para que o trabalhador veja na prática o valor que tem direito.
 
 O objetivo é que o Meu Direito CLT seja uma fonte confiável, inclusiva e acessível, fortalecendo a consciência trabalhista e prevenindo abusos.
+
+Documentação
+Aqui você encontrará informações detalhadas sobre a estrutura do projeto, guias de uso e outras documentações relevantes:
