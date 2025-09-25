@@ -1,4 +1,4 @@
-Welcome to the Meu-Direito-CLT wiki!
+Bem-vindo à Wiki do Projeto Meu-Direito-CLT!
 
 Problema
 
