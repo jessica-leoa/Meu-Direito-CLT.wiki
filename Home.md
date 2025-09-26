@@ -42,11 +42,5 @@ O objetivo é que o **Meu Direito CLT** seja uma **fonte confiável, inclusiva e
 
 Aqui você encontrará informações detalhadas sobre o projeto:
 
-* [[Guia do Usuário](https://chatgpt.com/c/68d6010c-52b0-8327-b1f9-2df2212fcb44#)](#)
-* [[Arquitetura do Sistema](https://chatgpt.com/c/68d6010c-52b0-8327-b1f9-2df2212fcb44#)](#)
-* [[Tecnologias Utilizadas](https://chatgpt.com/c/68d6010c-52b0-8327-b1f9-2df2212fcb44#)](#)
-* [[Processo de Contribuição](https://chatgpt.com/c/68d6010c-52b0-8327-b1f9-2df2212fcb44#)](#)
-* [[Roadmap do Projeto](https://chatgpt.com/c/68d6010c-52b0-8327-b1f9-2df2212fcb44#)](#)
-
 ---
 
