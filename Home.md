@@ -1,6 +1,6 @@
 ---
 
-# 👋 Olá, mundo! Bem-vindo(a) à Wiki do Projeto **Meu Direito CLT**
+# 👋 Bem-vindo(a) à Wiki do Projeto **Meu Direito CLT**
 
 Este espaço tem como objetivo documentar todas as informações importantes sobre o projeto **Meu Direito CLT**, desde sua concepção até a utilização prática. Aqui você encontrará guias, tutoriais e explicações que ajudarão a compreender tanto a parte técnica quanto o impacto social do sistema.
 
