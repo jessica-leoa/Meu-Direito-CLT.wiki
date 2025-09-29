@@ -1,134 +1,78 @@
-### **1. Explorar Direitos por Tema**
+## **1. Artigos CLT (Lei + Versão Simplificada)**
 
 **User Story:**
-Como um usuário, eu quero clicar no menu "Explorar por Tema" para visualizar os direitos trabalhistas organizados por categorias do dia a dia.
+Como um usuário, eu quero acessar os artigos da CLT organizados por temas do dia a dia para entender meus direitos de forma simples e acessível.
 
 **Critérios de Aceitação:**
 
 * Dado que o usuário está na tela inicial.
-* Quando o usuário clica no menu "Explorar por Tema".
-* Então o sistema deve exibir uma lista de categorias (ex: Férias, Jornada, Salário, Demissão).
-* E mensagens de erro devem ser exibidas se houver algum problema ao carregar os dados.
+* Quando ele clica no card “Artigos CLT”.
+* Então deve ver uma lista de categorias (ex: Férias, Jornada, Rescisão etc.).
+* Quando selecionar uma categoria, deve visualizar:
+
+  * O artigo da CLT correspondente (“lei seca”).
+  * Um botão ou aba “Versão Simplificada”, que exibe o mesmo artigo explicado em linguagem acessível.
+* E o sistema deve exibir mensagens claras caso não consiga carregar os artigos.
 
 **Tarefas de Desenvolvimento:**
 
-1. Desenvolvimento da Tela de Categorias
-
-   * Criar a estrutura básica da Tela de Categorias.
-   * Implementar a listagem de categorias disponíveis.
-   * Adicionar botão de seleção de categoria.
-
-2. Desenvolvimento da Tela de Lista de Direitos
-
-   * Criar a estrutura básica da Tela de Lista.
-   * Implementar a exibição dos direitos de acordo com a categoria selecionada.
-
-3. Lógica de Navegação e Interação
-
-   * Conectar o clique em uma categoria → abrir lista de direitos.
-   * Implementar passagem de dados entre telas (categoria → lista).
-
-4. Tratamento de Erros
-
-   * Identificar falhas no carregamento de categorias ou direitos.
-   * Exibir mensagens claras de erro.
-   * Garantir que a navegação não quebre em caso de erro.
+1. Criar tela de listagem de categorias de direitos.
+2. Implementar navegação: categoria → lista de artigos.
+3. Criar tela de artigo com abas/alternância: “Lei Seca” e “Versão Simplificada”.
+4. Adicionar tratamento de erros de carregamento de conteúdo.
 
 ---
 
-### **2. Visualizar Detalhe de um Direito**
+## **2. FAQ + Chatbot Trabalhista (IA com base na CLT)**
 
 **User Story:**
-Como um usuário, eu quero clicar em um direito trabalhista para visualizar informações detalhadas em linguagem simples.
-
-**Critérios de Aceitação:**
-
-* Dado que o usuário está na tela de lista de direitos.
-* Quando o usuário clica em um item.
-* Então o sistema deve exibir a Tela de Detalhes com resumo + link para o artigo oficial da CLT.
-* E deve permitir salvar o item nos favoritos.
-
-**Tarefas de Desenvolvimento:**
-
-1. Desenvolvimento da Tela de Detalhes
-
-   * Criar a estrutura básica da Tela de Detalhes.
-   * Implementar exibição do título, resumo e link oficial.
-   * Adicionar botão “Salvar nos Favoritos”.
-
-2. Lógica de Navegação e Interação
-
-   * Implementar navegação da lista para o detalhe.
-   * Garantir a passagem correta das informações do item selecionado.
-
-3. Função de Favoritar
-
-   * Implementar lógica para salvar o direito em “Favoritos”.
-   * Exibir feedback (ex: mensagem de sucesso).
-
-4. Tratamento de Erros
-
-   * Tratar falha ao carregar os detalhes.
-   * Exibir mensagens de erro claras ao usuário.
-
----
-
-### **3. Acessar Direitos Favoritos**
-
-**User Story:**
-Como um usuário, eu quero acessar meus direitos favoritos para visualizar rapidamente as informações que salvei.
+Como um usuário, eu quero acessar um FAQ com perguntas frequentes e também um chatbot inteligente para tirar minhas dúvidas específicas sobre a CLT, recebendo respostas confiáveis e fáceis de entender.
 
 **Critérios de Aceitação:**
 
 * Dado que o usuário está na tela inicial.
-* Quando o usuário clica no menu “Favoritos”.
-* Então o sistema deve exibir a lista de direitos salvos.
-* E deve permitir acessar novamente a Tela de Detalhes.
+* Quando ele clica no card “Dúvidas Frequentes”.
+* Então deve ver uma lista de perguntas no formato Accordion (abrir/fechar).
+* Quando clicar em uma pergunta, deve ver a resposta correspondente.
+* E deve haver um botão “Falar com o Chatbot Trabalhista”.
+* Ao abrir o chatbot, o usuário deve poder:
+
+  * Digitar sua dúvida em linguagem natural.
+  * Receber resposta baseada na CLT.
+  * Obter explicação em linguagem acessível.
+* Se o chatbot não conseguir responder, deve exibir uma mensagem amigável (“Desculpe, não consegui responder agora. Tente novamente mais tarde”).
 
 **Tarefas de Desenvolvimento:**
 
-1. Desenvolvimento da Tela de Favoritos
-
-   * Criar a estrutura básica da Tela de Favoritos.
-   * Implementar listagem de direitos salvos.
-
-2. Lógica de Navegação e Interação
-
-   * Conectar o clique em um item → abrir novamente a Tela de Detalhes.
-
-3. Tratamento de Erros
-
-   * Tratar caso o usuário ainda não tenha favoritos.
-   * Exibir mensagem informativa (ex: “Você ainda não salvou nenhum direito”).
+1. Criar tela de FAQ com Accordion para perguntas/respostas.
+2. Implementar botão de acesso ao chatbot.
+3. Criar interface do chat (campo de texto, botão enviar, área de mensagens).
+4. Integrar o chatbot com motor de IA treinado na CLT.
+5. Implementar tratamento de erros no FAQ e no chatbot.
 
 ---
 
-### **4. Ferramenta Rápida – Simulador de Férias (MVP apenas 1 ferramenta)**
+## **3. Quando devo procurar meus direitos (cenários práticos + provas + advogado público)**
 
 **User Story:**
-Como um usuário, eu quero usar a ferramenta de Simulador de Férias para calcular aproximadamente quanto vou receber nas férias.
+Como um usuário, eu quero ver exemplos práticos de situações trabalhistas em que devo procurar meus direitos, com orientações sobre provas e onde buscar ajuda, para me sentir seguro em agir.
 
 **Critérios de Aceitação:**
 
 * Dado que o usuário está na tela inicial.
-* Quando o usuário clica no menu “Ferramentas Rápidas” → “Simulador de Férias”.
-* Então o sistema deve exibir um formulário simples (salário mensal + tempo de trabalho).
-* E deve calcular o valor aproximado das férias.
+* Quando ele clica no card “Quando devo procurar meus direitos”.
+* Então deve ver uma lista de situações comuns (ex: salário atrasado, assédio, falta de assinatura na carteira, negativa de direitos da gestante).
+* Ao clicar em uma situação, deve abrir:
+
+  * Descrição simples do problema.
+  * Quais provas são recomendadas (holerite, prints, testemunhas etc.).
+  * Informação de onde buscar ajuda gratuita (Defensoria, sindicato, Ministério do Trabalho).
+* E mensagens de erro devem aparecer caso o conteúdo não esteja disponível.
 
 **Tarefas de Desenvolvimento:**
 
-1. Desenvolvimento da Tela do Simulador de Férias
+1. Criar tela de listagem de cenários práticos.
+2. Implementar detalhamento do cenário: descrição + provas recomendadas.
+3. Adicionar seção de contatos úteis (advogado público, defensoria, sindicato etc.).
+4. Implementar tratamento de erros de carregamento de conteúdo.
 
-   * Criar a estrutura básica da Tela do Simulador.
-   * Implementar campos de entrada: salário e tempo de trabalho.
-   * Adicionar botão “Calcular”.
-
-2. Lógica de Cálculo
-
-   * Implementar fórmula simples de cálculo (salário + 1/3 constitucional).
-   * Exibir resultado na tela.
-
-3. Tratamento de Erros
-
-   * Validar entradas do usuário (ex: campos vazios, valores inválidos).
-   * Exibir mensagens de erro adequadas.
