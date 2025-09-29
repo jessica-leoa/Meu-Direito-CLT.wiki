@@ -73,6 +73,6 @@ Como um usuário, eu quero ver exemplos práticos de situações trabalhistas em
 
 1. Criar tela de listagem de cenários práticos.
 2. Implementar detalhamento do cenário: descrição + provas recomendadas.
-3. Adicionar seção de contatos úteis (advogado público, defensoria, sindicato etc.).
+3. Adicionar sessão de contatos úteis (advogado público, defensoria, sindicato etc.).
 4. Implementar tratamento de erros de carregamento de conteúdo.
 
